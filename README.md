@@ -33,6 +33,12 @@ Open http://localhost:3001 after building.
 6. Optionally schedule an individual message and track it in Google Calendar.
 7. Track SMTP acceptance/failures and manually update replies or later bounces.
 
+## Output visualization
+
+The illustration below shows the kinds of results the app produces: ranked matches, an editable personalized draft, and outreach status tracking. Names and content are fictional examples; actual matches and scores depend on the profile.
+
+![Illustrative FoundrReach results showing ranked matches, an email draft, and outreach tracking](./docs/outreach-output.svg)
+
 ## Data
 
 The curated database is in `server/data/startups.ts`. It contains startup and founder records sourced from public company pages, portfolio announcements, conference talks, and public bios. Public facts should be revalidated before live outreach.
