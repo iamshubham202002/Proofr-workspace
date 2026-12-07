@@ -39,6 +39,8 @@ The illustration below shows the kinds of results the app produces: ranked match
 
 ![Illustrative FoundrReach results showing ranked matches, an email draft, and outreach tracking](./docs/outreach-output.svg)
 
+See [METHODOLOGY.md](./METHODOLOGY.md) for the matching, extraction, email-finding, and safety methodology.
+
 ## Data
 
 The curated database is in `server/data/startups.ts`. It contains startup and founder records sourced from public company pages, portfolio announcements, conference talks, and public bios. Public facts should be revalidated before live outreach.
@@ -48,7 +50,7 @@ The curated database is in `server/data/startups.ts`. It contains startup and fo
 - Build name/domain candidates from public founder names and startup domains.
 - Check syntax, MX, SPF, and mail-provider clues locally with Node DNS.
 - Permutations include `first@domain`, `first.last@domain`, `flast@domain`, and `firstlast@domain`.
-- This tool does not claim deliverability or send a message to a real founder.
+- The tool does not claim deliverability. Test sends block known startup domains; explicitly confirmed live outreach can send to real addresses when SMTP is configured.
 - Scale estimate for 1,000 founders: approximately `$0-$1.50` for a DIY DNS and SMTP-validation waterfall, `$8-$18` hybrid with limited commercial verification credits, or `$35-$90+` for a commercial API-first approach.
 
 ## Test-send safety
